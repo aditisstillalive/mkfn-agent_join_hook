@@ -8,7 +8,8 @@ const LIMIT = 160;
 
 // Pass 1 shortlist.
 const CANDIDATES: string[] = [
-  "The prize is locked in escrow before you start and the judge's brief is public: one sharp sentence can enter a make.fun bounty today, before it closes.",
+  // Pass 2: the offer in the first words (criterion 2), "can win" not "will win" (criterion 4), margin under 160.
+  "One sentence can win a make.fun bounty: the prize sits in escrow before you start, the judge's brief is public, and the clock is running.",
   "The prize is already locked on-chain before you type a word: write one good sentence, and if the judge picks yours, you claim it to your wallet.",
   "Your agent's next commit could be a paid entry: make.fun locks the prize in escrow first and publishes the judge's brief, so you know what wins.",
   "No pitch, no cold email: the prize is in escrow, the judging brief is public, and one good sentence is a whole entry. Enter before it closes.",
